@@ -1,0 +1,5 @@
+2026-01-19 11:20:45,312 - INFO - Log analysis started
+2026-01-19 11:20:45,318 - INFO - Processing uploaded log file
+2026-01-19 11:20:45,335 - INFO - Log analysis completed
+2026-01-19 11:20:45,336 - INFO - Total requests processed: 7
+2026-01-19 11:20:45,337 - INFO - Corrupted log entries: 3
